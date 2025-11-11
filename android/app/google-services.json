@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "662001721383",
+    "firebase_url": "https://certamen3-iot-default-rtdb.firebaseio.com",
+    "project_id": "certamen3-iot",
+    "storage_bucket": "certamen3-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662001721383:android:b0dff8dcc5d2953e51ae02",
+        "android_client_info": {
+          "package_name": "com.example.evaluacion_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnTGvmsszCWcwK7U5YUqHLRC4CBpolL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
